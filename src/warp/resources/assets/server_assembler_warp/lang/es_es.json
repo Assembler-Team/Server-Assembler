@@ -1,0 +1,15 @@
+{
+  "server_assembler_warp.not_found": "El warp '%s' no existe.",
+  "server_assembler_warp.addwarp.success": "Warp '%s' creado en %s.",
+  "server_assembler_warp.addwarp.duplicate_name": "Ya existe un warp llamado '%s'.",
+  "server_assembler_warp.delwarp.success": "El warp '%s' ha sido eliminado.",
+  "server_assembler_warp.spawn.success": "Teletransportado al spawn.",
+  "server_assembler_warp.warp.success": "Teletransportado al warp '%s'.",
+  "server_assembler_warp.warp.level_not_found": "No se pudo encontrar la dimensión '%s'.",
+  "server_assembler_warp.warps.none": "No hay warps establecidos.",
+  "server_assembler_warp.warps.header": "Warps:",
+  "server_assembler_warp.warps.teleport": "Haz clic para teletransportarte a %s",
+  "server_assembler_warp.panel.title": "Warps",
+  "server_assembler_warp.panel.teleport": "Teletransportarse",
+  "server_assembler_warp.panel.delete": "Eliminar"
+}

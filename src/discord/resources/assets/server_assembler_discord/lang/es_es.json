@@ -1,0 +1,5 @@
+{
+  "server_assembler_discord.playerlist.description": "Muestra quién está en el servidor de Minecraft",
+  "server_assembler_discord.playerlist.header": "Jugadores en línea (%s/%s):",
+  "server_assembler_discord.playerlist.nobody": "No hay nadie en línea"
+}

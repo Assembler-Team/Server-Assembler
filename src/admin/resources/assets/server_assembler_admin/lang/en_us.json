@@ -1,0 +1,13 @@
+{
+  "server_assembler_admin.status": "Server Assembler is running with these modules: %s. Operators who install it on their client as well can manage them on a screen.",
+  "server_assembler_admin.reloaded": "Reloaded the settings and translations of Server Assembler. Some settings need a restart.",
+  "server_assembler_admin.needs_assembler_core": "Install the mod Assembler Core to see the screens of Server Assembler.",
+  "server_assembler_admin.settings": "Settings",
+  "server_assembler_admin.settings.changed": "Changed the setting %s to %s.",
+  "server_assembler_admin.settings.invalid": "'%s' is not a valid value.",
+  "server_assembler_admin.screen.search": "Search",
+  "server_assembler_admin.screen.back": "Back",
+  "server_assembler_admin.screen.confirm": "Are you sure?",
+  "server_assembler_admin.screen.refresh": "Refresh",
+  "server_assembler_admin.screen.restart": "Takes effect after a restart of the server"
+}

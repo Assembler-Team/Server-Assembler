@@ -1,0 +1,15 @@
+{
+  "server_assembler_player_management.one_player": "Please specify exactly one player.",
+  "server_assembler_player_management.no_data": "%s has never played on this server, or is joining right now.",
+  "server_assembler_player_management.playerpos.online": "%s is at",
+  "server_assembler_player_management.playerpos.offline": "%s was last seen at",
+  "server_assembler_player_management.playerpos.teleport": "Click to teleport",
+  "server_assembler_player_management.offlinetp.online": "%s is online. Use /tp instead.",
+  "server_assembler_player_management.offlinetp.success": "%s will join at %s.",
+  "server_assembler_player_management.inview.title": "Inventory of %s",
+  "server_assembler_player_management.echestview.title": "Ender chest of %s",
+  "server_assembler_player_management.panel.title": "Players",
+  "server_assembler_player_management.panel.teleport": "Teleport",
+  "server_assembler_player_management.panel.inventory": "Inventory",
+  "server_assembler_player_management.panel.ender_chest": "Ender chest"
+}

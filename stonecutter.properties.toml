@@ -1,0 +1,75 @@
+# See https://stonecutter.kikugie.dev/wiki/v2/reference/gradle-api/structured-properties
+mod.id = "server_assembler"
+mod.name = "Server Assembler"
+mod.group = "com.macuguita"
+mod.version = "0.1.0"
+mod.license = "EUPL-1.2"
+
+publish.status = "stable"
+publish.dry_run = false
+publish.modrinth = true
+publish.modrinth_id = "AAAAAAAA"
+publish.curseforge = true
+publish.curseforge_id = "000000"
+publish.github = true
+publish.maven = true
+publish.maven_url = "https://maven.macuguita.com/releases"
+
+deps.fabric_loader = "0.20.1"
+deps.fabric_kotlin = "1.14.4+kotlin.2.5.0"
+loomx.loom_version = "1.20.2"
+deps.mixin = "0.8.5"
+deps.mixinextras = "0.5.5"
+# The config library of Assembler Core. Works without it, so it is bundled
+deps.assembler_config = "1.0.1"
+
+["1.21.1"]
+# Optional, for the screens of operators who have the mod on their client
+deps.assembler_core = "1.0.1+1.21.1"
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.21.1"]
+
+[fabric."1.21.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.21.1"
+deps.fabric_api = "0.116.19+1.21.1"
+
+[neoforge."1.21.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.21.1]"
+deps.neo_loader = "21.1.268"
+deps.kotlin_forge = "2.22.0-k2.5.0-3.0+neoforge"
+
+["26.1.2"]
+# Optional, for the screens of operators who have the mod on their client
+deps.assembler_core = "1.0.1+26.1.2"
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["26.1", "26.1.1", "26.1.2"]
+
+[fabric."26.1.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = ">=26.1 <=26.1.2"
+deps.fabric_api = "0.155.5+26.1.2"
+
+[neoforge."26.1.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[26.1.2]"
+deps.neo_loader = "26.1.2.130"
+deps.kotlin_forge = "2.22.0-k2.5.0-3.1+neoforge"
+
+["1.20.1"]
+# Optional, for the screens of operators who have the mod on their client
+deps.assembler_core = "1.0.1+1.20.1"
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.20.1"]
+
+[fabric."1.20.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.20.1"
+deps.fabric_api = "0.92.13+1.20.1"
+
+[forge."1.20.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.20.1]"
+deps.forge_loader = "1.20.1-47.4.32"
+deps.kotlin_forge = "2.22.0-k2.5.0-2.0+forge"

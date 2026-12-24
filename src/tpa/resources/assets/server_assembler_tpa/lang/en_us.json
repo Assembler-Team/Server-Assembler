@@ -1,0 +1,15 @@
+{
+  "server_assembler_tpa.request.self": "You cannot request a teleport to yourself.",
+  "server_assembler_tpa.request.already_sent": "You already have a pending request to this player.",
+  "server_assembler_tpa.request.too_many": "%s has too many pending requests.",
+  "server_assembler_tpa.request.sent.to": "Sent teleport request to %s.",
+  "server_assembler_tpa.request.sent.here": "Requested %s to teleport to you.",
+  "server_assembler_tpa.request.target.to": "%s wants to teleport to you.",
+  "server_assembler_tpa.request.target.here": "%s wants you to teleport to them.",
+  "server_assembler_tpa.request.accept": "[Click to accept]",
+  "server_assembler_tpa.request.accept.tooltip": "Click to accept teleport request",
+  "server_assembler_tpa.accept.no_requests": "You have no pending requests.",
+  "server_assembler_tpa.accept.no_requests_from": "You have no request from %s.",
+  "server_assembler_tpa.accept.host": "%s has teleported to you.",
+  "server_assembler_tpa.accept.traveler": "You have teleported to %s."
+}

@@ -1,0 +1,13 @@
+{
+  "server_assembler_admin.status": "Server Assembler está funcionando con estos módulos: %s. Los operadores que también lo instalen en su cliente pueden gestionarlos en una pantalla.",
+  "server_assembler_admin.reloaded": "Se han recargado los ajustes y las traducciones de Server Assembler. Algunos ajustes necesitan un reinicio.",
+  "server_assembler_admin.needs_assembler_core": "Instala el mod Assembler Core para ver las pantallas de Server Assembler.",
+  "server_assembler_admin.settings": "Ajustes",
+  "server_assembler_admin.settings.changed": "Se ha cambiado el ajuste %s a %s.",
+  "server_assembler_admin.settings.invalid": "'%s' no es un valor válido.",
+  "server_assembler_admin.screen.search": "Buscar",
+  "server_assembler_admin.screen.back": "Volver",
+  "server_assembler_admin.screen.confirm": "¿Seguro?",
+  "server_assembler_admin.screen.refresh": "Actualizar",
+  "server_assembler_admin.screen.restart": "Se aplica después de reiniciar el servidor"
+}

@@ -1,0 +1,15 @@
+{
+  "server_assembler_player_management.one_player": "Por favor, especifica solamente a un jugador.",
+  "server_assembler_player_management.no_data": "%s nunca ha jugado en este servidor, o está entrando ahora mismo.",
+  "server_assembler_player_management.playerpos.online": "%s está en",
+  "server_assembler_player_management.playerpos.offline": "%s fue visto por última vez en",
+  "server_assembler_player_management.playerpos.teleport": "Haz clic para teletransportarte",
+  "server_assembler_player_management.offlinetp.online": "%s está en línea. Usa /tp en su lugar.",
+  "server_assembler_player_management.offlinetp.success": "%s entrará en %s.",
+  "server_assembler_player_management.inview.title": "Inventario de %s",
+  "server_assembler_player_management.echestview.title": "Cofre de ender de %s",
+  "server_assembler_player_management.panel.title": "Jugadores",
+  "server_assembler_player_management.panel.teleport": "Teletransportarse",
+  "server_assembler_player_management.panel.inventory": "Inventario",
+  "server_assembler_player_management.panel.ender_chest": "Cofre de ender"
+}

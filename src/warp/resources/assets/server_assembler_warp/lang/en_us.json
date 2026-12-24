@@ -1,0 +1,15 @@
+{
+  "server_assembler_warp.not_found": "Warp '%s' does not exist.",
+  "server_assembler_warp.addwarp.success": "Warp '%s' created at %s.",
+  "server_assembler_warp.addwarp.duplicate_name": "A warp named '%s' already exists.",
+  "server_assembler_warp.delwarp.success": "Warp '%s' has been removed.",
+  "server_assembler_warp.spawn.success": "Teleported to spawn.",
+  "server_assembler_warp.warp.success": "Teleported to warp '%s'.",
+  "server_assembler_warp.warp.level_not_found": "Could not find dimension '%s'.",
+  "server_assembler_warp.warps.none": "There are no warps set.",
+  "server_assembler_warp.warps.header": "Warps:",
+  "server_assembler_warp.warps.teleport": "Click to teleport to %s",
+  "server_assembler_warp.panel.title": "Warps",
+  "server_assembler_warp.panel.teleport": "Teleport",
+  "server_assembler_warp.panel.delete": "Delete"
+}

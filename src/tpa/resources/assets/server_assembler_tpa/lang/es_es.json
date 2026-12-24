@@ -1,0 +1,15 @@
+{
+  "server_assembler_tpa.request.self": "No puedes solicitar teletransportarte a ti mismo.",
+  "server_assembler_tpa.request.already_sent": "Ya tienes una solicitud pendiente con este jugador.",
+  "server_assembler_tpa.request.too_many": "%s tiene demasiadas solicitudes pendientes.",
+  "server_assembler_tpa.request.sent.to": "Solicitud de teletransporte enviada a %s.",
+  "server_assembler_tpa.request.sent.here": "Has solicitado que %s se teletransporte a ti.",
+  "server_assembler_tpa.request.target.to": "%s quiere teletransportarse a ti.",
+  "server_assembler_tpa.request.target.here": "%s quiere que te teletransportes a su posición.",
+  "server_assembler_tpa.request.accept": "[Haz clic para aceptar]",
+  "server_assembler_tpa.request.accept.tooltip": "Haz clic para aceptar la solicitud de teletransporte",
+  "server_assembler_tpa.accept.no_requests": "No tienes solicitudes pendientes.",
+  "server_assembler_tpa.accept.no_requests_from": "No tienes solicitudes de %s.",
+  "server_assembler_tpa.accept.host": "%s se ha teletransportado a ti.",
+  "server_assembler_tpa.accept.traveler": "Te has teletransportado a %s."
+}
